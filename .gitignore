@@ -1,0 +1,11 @@
+MySQL/data/
+
+.env
+*.env
+
+.DS_Store
+Thumbs.db
+
+*.log
+*.tmp
+*.bak
